@@ -15,29 +15,29 @@
     "test:watch": "NODE_OPTIONS=--experimental-vm-modules jest --watch"
   },
   "dependencies": {
-    "@fastify/swagger": "^9.9.5",
-    "@fastify/swagger-ui": "^6.1.4",
-    "@fastify/websocket": "^11.3.7",
+    "@fastify/swagger": "^9.10.0",
+    "@fastify/swagger-ui": "^6.1.5",
+    "@fastify/websocket": "^11.3.8",
     "better-sqlite3": "^13.2.0",
-    "fastify": "^5.12.8",
-    "firebase-admin": "^14.5.1",
+    "fastify": "^5.12.9",
+    "firebase-admin": "^14.6.0",
     "umpire-agent": "file:../agent"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/better-sqlite3": "^9.6.0",
     "@types/jest": "^30.0.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "@types/ws": "^8.18.2",
-    "eslint": "^10.15.0",
-    "eslint-config-prettier": "^10.1.8",
-    "globals": "^17.14.0",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "globals": "^17.15.0",
     "jest": "^30.5.2",
     "jest-junit": "^17.0.0",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "ts-jest": "^29.4.15",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^5.7.3",
-    "typescript-eslint": "^8.73.0"
+    "typescript-eslint": "^8.75.0"
   }
 }
